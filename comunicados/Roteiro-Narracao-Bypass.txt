@@ -1,27 +1,28 @@
-ROTEIRO DE NARRAÇÃO - VÍDEO DO BYPASS (ANÁPOLIS)
-Duração do vídeo: 56 segundos. Gere um áudio por bloco, de preferência.
-Pronúncia: "bypass" se fala "bai-pás".
+ROTEIRO DE NARRAÇÃO - VÍDEO DO BYPASS | ANÁPOLIS (APROVADO EM 18/12/2026)
+Duração: 56 segundos. Tom: institucional, técnico e informativo.
+Tags no padrão ElevenLabs v3. No Multilingual v2, troque [short pause] por <break time="0.4s" />.
+"Bypass" já está escrito como se fala: "bai-pás".
 
-BLOCO 1 - entra em 0:00 (até 0:07)
-A partir de segunda-feira, dia vinte e um, você vai ver tubos por cima do asfalto na Avenida Brasil, em Anápolis.
+BLOCO 1 - 00:00 a 00:07
+[professional] [calm] A partir de vinte e um de dezembro, [short pause] a Avenida Goiás, em Anápolis, receberá uma intervenção na rede coletora de esgoto.
 
-BLOCO 2 - entra em 0:08 (até 0:13)
-Pode ficar tranquilo. É um bypass: um desvio provisório do esgoto.
+BLOCO 2 - 00:08 a 00:13
+[professional] Para viabilizar essa intervenção, [short pause] será utilizado um sistema de bai-pás.
 
-BLOCO 3 - entra em 0:13 (até 0:24)
-Funciona assim. Para trocar a rede de esgoto, ela precisa estar seca. Então o esgoto sobe, passa por um tubo provisório por cima da rua e desce mais adiante.
+BLOCO 3 - 00:13 a 00:24
+[professional] [calm] A técnica consiste no desvio temporário do fluxo de esgoto, [short pause] por meio de bombeamento e tubulações provisórias instaladas na superfície, [short pause] contornando o trecho em intervenção.
 
-BLOCO 4 - entra em 0:24 (até 0:28)
-Com a rede seca, a equipe faz a troca com segurança.
+BLOCO 4 - 00:24 a 00:28
+[professional] Dessa forma, a substituição da rede ocorre em condições operacionais mais seguras.
 
-BLOCO 5 - entra em 0:29 (até 0:35)
-Quando a rede nova fica pronta, o esgoto volta a passar por baixo, e o bypass é retirado.
+BLOCO 5 - 00:29 a 00:35
+[professional] Concluída a intervenção, [short pause] o fluxo é direcionado à nova rede, e o sistema provisório é desmobilizado.
 
-BLOCO 6 - entra em 0:35 (até 0:41)
-É temporário, é seguro, e o sistema de esgoto continua funcionando normalmente durante a obra.
+BLOCO 6 - 00:35 a 00:41
+[professional] [reassuring] A solução permite a continuidade operacional do sistema de esgotamento sanitário durante as obras.
 
-BLOCO 7 - entra em 0:42 (até 0:49)
-O serviço começa na segunda, vinte e um de dezembro, no trecho da Avenida Brasil até a Rua General Joaquim Inácio.
+BLOCO 7 - 00:42 a 00:49
+[professional] Os serviços serão iniciados no trecho da Avenida Goiás, [short pause] entre a Rua General Joaquim Inácio e a Avenida Brasil Norte.
 
-BLOCO 8 - entra em 0:50 (até 0:55)
-Um comunicado da Saneago e da Prefeitura de Anápolis. Execução: Norte Sul.
+BLOCO 8 - 00:50 a 00:55
+[professional] [calm] Um comunicado da Saneago e da Prefeitura de Anápolis. [pause] Execução: Norte Sul.
