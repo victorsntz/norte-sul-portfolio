@@ -1,28 +1,17 @@
-ROTEIRO DE NARRAÇÃO - VÍDEO DO BYPASS | ANÁPOLIS (APROVADO EM 18/12/2026)
-Duração: 56 segundos. Tom: institucional, técnico e informativo.
-Tags no padrão ElevenLabs v3. No Multilingual v2, troque [short pause] por <break time="0.4s" />.
-"Bypass" já está escrito como se fala: "bai-pás".
+ROTEIRO DE NARRAÇÃO - VÍDEO MND + BYPASS | ANÁPOLIS (versão 18/12/2026, com ênfase no método não destrutivo)
 
-BLOCO 1 - 00:00 a 00:07
-[professional] [calm] A partir de vinte e um de dezembro, [short pause] a Avenida Goiás, em Anápolis, receberá uma intervenção na rede coletora de esgoto.
+A partir de vinte e um de dezembro, a Avenida Goiás, em Anápolis, receberá a substituição da rede coletora de esgoto.
 
-BLOCO 2 - 00:08 a 00:13
-[professional] Para viabilizar essa intervenção, [short pause] será utilizado um sistema de bai-pás.
+A população pode ficar tranquila: a avenida não será cortada de ponta a ponta.
 
-BLOCO 3 - 00:13 a 00:24
-[professional] [calm] A técnica consiste no desvio temporário do fluxo de esgoto, [short pause] por meio de bombeamento e tubulações provisórias instaladas na superfície, [short pause] contornando o trecho em intervenção.
+A obra será feita pelo método não destrutivo. A nova tubulação é instalada por baixo da terra, o que evita o corte de toda a via.
 
-BLOCO 4 - 00:24 a 00:28
-[professional] Dessa forma, a substituição da rede ocorre em condições operacionais mais seguras.
+Serão abertas valas apenas em pontos estratégicos. Com isso, o tráfego na avenida é mantido, com a via sinalizada, e os transtornos para moradores e comerciantes são reduzidos.
 
-BLOCO 5 - 00:29 a 00:35
-[professional] Concluída a intervenção, [short pause] o fluxo é direcionado à nova rede, e o sistema provisório é desmobilizado.
+Durante os serviços, o esgoto será desviado por um sistema de bypass: uma tubulação provisória, instalada na superfície e operada por bombeamento.
 
-BLOCO 6 - 00:35 a 00:41
-[professional] [reassuring] A solução permite a continuidade operacional do sistema de esgotamento sanitário durante as obras.
+Assim, o esgoto das residências e dos comércios continua funcionando normalmente durante toda a obra.
 
-BLOCO 7 - 00:42 a 00:49
-[professional] Os serviços serão iniciados no trecho da Avenida Goiás, [short pause] entre a Rua General Joaquim Inácio e a Avenida Brasil Norte.
+Os serviços serão iniciados no trecho da Avenida Goiás, entre a Rua General Joaquim Inácio e a Avenida Brasil Norte.
 
-BLOCO 8 - 00:50 a 00:55
-[professional] [calm] Um comunicado da Saneago e da Prefeitura de Anápolis. [pause] Execução: Norte Sul.
+Um comunicado da Saneago e da Prefeitura de Anápolis. Execução: Norte Sul.
