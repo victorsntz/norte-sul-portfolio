@@ -5,7 +5,7 @@ Foco: time Norte Sul em campo, a operação e o resultado. Takes com Defesa Civi
 Formato: 1080x1920, 5 a 7 s por story, em câmera lenta leve (gravado em 60 fps), com o som ambiente baixo.
 Destaque sugerido: **Alagamentos** (ou "Mogi").
 
-As prévias usam a miniatura do Drive, então a imagem está esticada. No vídeo final o recorte sai em 4K.
+Os vídeos finais estão nesta pasta (Seq-A, Seq-B e Seq-C). As prévias em JPG usam a miniatura do Drive, por isso estão esticadas.
 
 ---
 
@@ -15,7 +15,7 @@ As prévias usam a miniatura do Drive, então a imagem está esticada. No vídeo
 |---|---|---|---|
 | A1 | 037 (drone) | MOGI DAS CRUZES · 18 DE DEZEMBRO | A água subiu. A Norte Sul entrou. + logo |
 | A2 | 063 (drone) | SUCÇÃO A VÁCUO | Caminhões de sucção direto nas ruas alagadas. |
-| A3 | 084 (câmera) | NA OPERAÇÃO | Conexão feita. Sucção começando. |
+| A3 | 084 (câmera) | NA OPERAÇÃO | Cada detalhe conferido de perto. |
 | A4 | 068 (drone) | TIME EM CAMPO | O mangote vai onde a água está. |
 | A5 | 094 (drone) | EQUIPE NORTE SUL | Gente que entra na água pra cidade voltar a andar. + logo |
 
